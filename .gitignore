@@ -1,0 +1,7 @@
+# Ignore audio files and the trained model
+*.mp3
+*.wav
+*.joblib
+
+# Ignore Python cache files
+__pycache__/
